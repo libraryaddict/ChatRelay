@@ -417,7 +417,7 @@ function escapeSpecialCharacters(text: string): string {
 }
 
 export function removeKolEmote(sender: string, msg: string): string {
-  const pattern = `^(?:<b>|<i>|<(?:font|a) [^>]*>)+${sender}(?:</b>|</i>|</a>|</font>)+ `;
+  const pattern = `^(?:<b>|<i>|<(?:font|a) [^>]*>)+(?:<span data-pname="${sender}">.*?|${sender})(?:</b>|</i>|</a>|</font>|</span>)+ `;
 
   const match = msg.match(new RegExp(pattern, "i"));
 

@@ -77,3 +77,8 @@ Sender: Marge (#1469700)
 {"who":{"name":"System","id":"1","color":"black"},"msg":"Test 2 made another 7-Day Roguelike this year.  Check it out:  <a href=\"https:\/\/zapjackson.itch.io\/tic-tac-tomb\" style=\"text-decoration: underline\" target=_blank>Tic-Tac-Tomb<\/a>."}
 [System Message] Test 2 made another 7-Day Roguelike this year. Check it out: https://zapjackson.itch.io/tic-tac-tomb.
 **[System Message]** Test 2 made another 7-Day Roguelike this year. Check it out: [Tic-Tac-Tomb](<https://zapjackson.itch.io/tic-tac-tomb>).
+
+Sender: Irrat
+{"msg":"<i><b><a target=mainpane href=\"showplayer.php?who=3469406\"><font color=\"#CC3300\"><span data-pname=\"Irrat\"><span style=\"--ncgi1base:#CC3300\"><span class=\"ncgi1c\">I<i><\/i><\/span>rrat<\/span><\/span><\/font><\/a><\/b> <b><img src=\"https:\/\/images.kingdomofloathing.com\/otherimages\/12x12skull.gif\" height=\"12\" width=\"12\" \/> sighs <img src=\"https:\/\/images.kingdomofloathing.com\/otherimages\/12x12skull.gif\" height=\"12\" width=\"12\" \/><\/b><\/i>","type":"public","mid":"1577681288","who":{"name":"<span data-pname=\"Irrat\"><span style=\"--ncgi1base:#CC3300\"><span class=\"ncgi1c\">I<i><\/i><\/span>rrat<\/span><\/span>","id":"3469406","color":"#CC3300","ncgi":1,"ncgiv":"4586fcfaddf8"},"format":"1","channel":"games","channelcolor":"green","time":"1797544605"}
+/me [Irrat] :skull: sighs :skull:
+***[Irrat]** :skull: sighs :skull:*

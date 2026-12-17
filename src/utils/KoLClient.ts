@@ -592,6 +592,14 @@ export class KoLClient extends KolProcessor implements ChatChannel {
       const newWhispers: KOLMessage[] = newChatMessagesResponse["msgs"];
 
       for (const message of newWhispers) {
+        for (const user of [message.who, message.for]) {
+          const plainName = user?.name?.match(/data-pname="([^"]+)"/);
+
+          if (plainName != null) {
+            user.name = plainName[1];
+          }
+        }
+
         if (!message.msg || typeof message.msg !== "string") {
           continue;
         }
